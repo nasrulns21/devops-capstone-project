@@ -124,3 +124,25 @@ class TestAccountService(TestCase):
         self.assertEqual(response.status_code, status.HTTP_415_UNSUPPORTED_MEDIA_TYPE)
 
     # ADD YOUR TEST CASES HERE ...
+
+    def test_account_lifecycle(self):
+        """List, read, update and delete a customer account."""
+        account = self._create_accounts(1)[0]
+        url = f"{BASE_URL}/{account.id}"
+        self.assertEqual(self.client.get(url).get_json()["id"], account.id)
+        self.assertEqual([row["id"] for row in self.client.get(BASE_URL).get_json()], [account.id])
+        data = account.serialize()
+        data["name"] = "Updated Customer"
+        response = self.client.put(url, json=data)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(self.client.get(url).get_json()["name"], data["name"])
+        self.assertEqual(self.client.delete(url).status_code, 204)
+        self.assertEqual(self.client.get(url).status_code, 404)
+
+    def test_security_and_cors_headers(self):
+        """Protect responses and allow the configured application origin."""
+        origin = "http://localhost:8080"
+        response = self.client.get(BASE_URL, headers={"Origin": origin})
+        self.assertEqual(response.headers["X-Content-Type-Options"], "nosniff")
+        self.assertIn("Content-Security-Policy", response.headers)
+        self.assertEqual(response.headers["Access-Control-Allow-Origin"], origin)
