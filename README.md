@@ -1,4 +1,8 @@
-# DevOps Capstone Template
+# Customer Accounts Microservice — DevOps Capstone Project
+
+[![CI Build](https://github.com/nasrulns21/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)](https://github.com/nasrulns21/devops-capstone-project/actions/workflows/ci-build.yaml)
+
+The service manages customer accounts through REST endpoints for creating, listing, reading, updating and deleting records. The CI build checks code style and runs the account service tests.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
