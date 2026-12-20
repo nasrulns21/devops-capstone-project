@@ -1,11 +1,11 @@
 # Customer Accounts · Sprint board
 
-[Project issues](https://github.com/nasrulns21/devops-capstone-project/issues) · Plan Sprint 1 with estimates for the account lifecycle
+[Project issues](https://github.com/nasrulns21/devops-capstone-project/issues) · Verify Sprint 1 account operations and plan Sprint 2
 
 | New Issues | Ice Box | Product Backlog | Sprint Backlog | Done |
 |----|----|----|----|----|
-|   | [Need the ability to automate continuous integration checks](../../issues/6) · **Technical Debt** · Sprint 2 · 3 pts |   | [Setting up the development environment](../../issues/1) · **Technical Debt** · Sprint 1 · 3 pts |   |
-|   | [Need to add security headers and CORS policies](../../issues/7) · **Technical Debt** · Sprint 2 · 3 pts |   | [Read an account from the service](../../issues/2) · **Enhancement** · Sprint 1 · 2 pts |   |
-|   | [Containerize your microservice using Docker](../../issues/8) · **Technical Debt** · Sprint 3 · 3 pts |   | [List all accounts in the service](../../issues/3) · **Enhancement** · Sprint 1 · 2 pts |   |
-|   | [Deploy your Docker image to Kubernetes](../../issues/9) · **Technical Debt** · Sprint 3 · 5 pts |   | [Update an account in the service](../../issues/4) · **Enhancement** · Sprint 1 · 3 pts |   |
-|   | [Create a CD pipeline to automate deployment to Kubernetes](../../issues/10) · **Technical Debt** · Sprint 3 · 5 pts |   | [Delete an account from the service](../../issues/5) · **Enhancement** · Sprint 1 · 2 pts |   |
+|   | [Containerize your microservice using Docker](../../issues/8) · **Technical Debt** · Sprint 3 · 3 pts |   | [Need the ability to automate continuous integration checks](../../issues/6) · **Technical Debt** · Sprint 2 · 3 pts | [Setting up the development environment](../../issues/1) · **Technical Debt** · Sprint 1 · 3 pts |
+|   | [Deploy your Docker image to Kubernetes](../../issues/9) · **Technical Debt** · Sprint 3 · 5 pts |   | [Need to add security headers and CORS policies](../../issues/7) · **Technical Debt** · Sprint 2 · 3 pts | [Read an account from the service](../../issues/2) · **Enhancement** · Sprint 1 · 2 pts |
+|   | [Create a CD pipeline to automate deployment to Kubernetes](../../issues/10) · **Technical Debt** · Sprint 3 · 5 pts |   |   | [List all accounts in the service](../../issues/3) · **Enhancement** · Sprint 1 · 2 pts |
+|   |   |   |   | [Update an account in the service](../../issues/4) · **Enhancement** · Sprint 1 · 3 pts |
+|   |   |   |   | [Delete an account from the service](../../issues/5) · **Enhancement** · Sprint 1 · 2 pts |
